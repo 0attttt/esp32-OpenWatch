@@ -6,6 +6,8 @@ A lightweight, smooth, pure **C11 + LVGL v9 (ESP-IDF v5.5+)** smartwatch firmwar
 
 ![ESP32-S3 AMOLED Watch OS Banner](docs/preview_watch_banner.png)
 
+![Core Apps & Offline Mini-Games](docs/preview_watch_apps.png)
+
 ---
 
 ## ✨ Features
