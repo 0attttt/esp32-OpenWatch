@@ -1,0 +1,37 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "hw_board.c"
+        "hw_power_sleep.c"
+        "net_config.c"
+        "ui_router.c"
+        "scr_watchface.c"
+        "scr_control_center.c"
+        "scr_launcher.c"
+        "scr_widgets.c"
+        "scr_clock.c"
+        "scr_steps.c"
+        "scr_calendar.c"
+        "scr_weather_stocks.c"
+        "scr_music_remote.c"
+        "scr_calculator.c"
+        "scr_flashlight.c"
+        "scr_notifications.c"
+        "scr_settings.c"
+        "scr_power.c"
+        "scr_gallery.c"
+        "scr_games.c"
+    INCLUDE_DIRS "." ".."
+    REQUIRES
+        app_update
+        driver
+        esp_timer
+        fatfs
+        nvs_flash
+        esp_wifi
+        esp_netif
+        esp_event
+        esp_http_server
+        esp_http_client
+        json
+)
